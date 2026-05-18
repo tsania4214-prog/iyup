@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Curate. - Discover your next great idea.</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-fixed": "#211922",
+                    "secondary-container": "#eadbe8",
+                    "inverse-surface": "#30312b",
+                    "secondary": "#665b66",
+                    "surface-container-highest": "#e4e3da",
+                    "on-background": "#1b1c17",
+                    "primary-fixed-dim": "#ffb3ad",
+                    "on-tertiary-fixed-variant": "#004b73",
+                    "error-container": "#ffdad6",
+                    "on-tertiary-fixed": "#001e31",
+                    "on-secondary": "#ffffff",
+                    "on-secondary-fixed-variant": "#4e444e",
+                    "tertiary-container": "#0079b6",
+                    "inverse-primary": "#ffb3ad",
+                    "background": "#fbf9f0",
+                    "surface-container": "#f0eee5",
+                    "tertiary-fixed-dim": "#92ccff",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary-container": "#6a5f6a",
+                    "surface-tint": "#c0001b",
+                    "on-tertiary-container": "#f7f9ff",
+                    "primary": "#b7001a",
+                    "secondary-fixed": "#eddeeb",
+                    "on-surface-variant": "#5e3f3c",
+                    "on-primary": "#ffffff",
+                    "tertiary": "#005f90",
+                    "inverse-on-surface": "#f3f1e8",
+                    "tertiary-fixed": "#cce5ff",
+                    "primary-container": "#e60023",
+                    "outline-variant": "#e8bcb8",
+                    "surface-container-high": "#eae8df",
+                    "outline": "#936e6b",
+                    "error": "#ba1a1a",
+                    "on-primary-fixed-variant": "#930012",
+                    "on-primary-fixed": "#410004",
+                    "secondary-fixed-dim": "#d1c2cf",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-dim": "#dcdad1",
+                    "surface": "#fbf9f0",
+                    "on-surface": "#1b1c17",
+                    "surface-container-low": "#f6f4eb",
+                    "primary-fixed": "#ffdad7",
+                    "on-error": "#ffffff",
+                    "on-primary-container": "#fff7f6",
+                    "on-error-container": "#93000a",
+                    "surface-bright": "#fbf9f0",
+                    "surface-variant": "#e4e3da"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "mobile-padding": "16px",
+                    "section-xs": "48px",
+                    "section-lg": "96px",
+                    "grid-gap": "16px",
+                    "max-width": "1440px",
+                    "desktop-padding": "32px"
+            },
+            "fontFamily": {
+                    "h2": ["Plus Jakarta Sans"],
+                    "body-reg": ["Plus Jakarta Sans"],
+                    "display-hero-mobile": ["Plus Jakarta Sans"],
+                    "label-caps": ["Plus Jakarta Sans"],
+                    "h1": ["Plus Jakarta Sans"],
+                    "display-hero": ["Plus Jakarta Sans"],
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "body-sm": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "h2": ["20px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "body-reg": ["14px", {"lineHeight": "1.4", "fontWeight": "700"}],
+                    "display-hero-mobile": ["44px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "label-caps": ["11px", {"lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                    "h1": ["24px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "display-hero": ["70px", {"lineHeight": "1.0", "letterSpacing": "-0.04em", "fontWeight": "600"}],
+                    "body-lg": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "body-sm": ["12px", {"lineHeight": "1.4", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .masonry-item {
+            break-inside: avoid;
+            margin-bottom: 16px;
+        }
+        .custom-shadow {
+            box-shadow: 0px 1px 3px rgba(0,0,0,0.08);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-lg">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/90 dark:bg-surface/90 backdrop-blur-md shadow-sm border-b border-surface-container-highest dark:border-surface-variant">
+<div class="flex justify-between items-center px-desktop-padding h-20 max-w-max-width mx-auto">
+<div class="flex items-center gap-8">
+<a class="font-h1 text-h1 text-primary dark:text-inverse-primary tracking-tighter" href="#">Curate.</a>
+<nav class="hidden md:flex gap-6 items-center">
+<a class="font-body-reg text-body-reg text-on-surface dark:text-on-surface-variant border-b-2 border-primary pb-1" href="#">Explore</a>
+<a class="font-body-reg text-body-reg text-secondary dark:text-secondary-fixed-dim hover:text-primary transition-colors" href="#">Create</a>
+<a class="font-body-reg text-body-reg text-secondary dark:text-secondary-fixed-dim hover:text-primary transition-colors" href="#">Boards</a>
+</nav>
+</div>
+<div class="flex-1 max-w-xl px-8 hidden md:block">
+<div class="relative w-full">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant">search</span>
+<input class="w-full h-12 bg-surface-container-low border-none rounded-full pl-12 pr-4 focus:ring-2 focus:ring-primary/20 font-body-lg" placeholder="Search for inspiration..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button class="p-2 hover:bg-surface-container-low dark:hover:bg-surface-container-highest rounded-full transition-all flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary" data-icon="notifications">notifications</span>
+</button>
+<button class="p-2 hover:bg-surface-container-low dark:hover:bg-surface-container-highest rounded-full transition-all flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary" data-icon="person">person</span>
+</button>
+</div>
+</div>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="max-w-max-width mx-auto px-desktop-padding py-section-lg flex flex-col items-center text-center">
+<h1 class="font-display-hero text-display-hero md:text-display-hero mb-6 text-on-surface max-w-4xl">
+                Discover your next great idea.
+            </h1>
+<p class="text-on-surface-variant font-body-lg max-w-2xl mb-10">
+                Explore a hand-picked collection of inspiration ranging from minimalist architecture to cutting-edge digital design. Your journey to creative excellence starts here.
+            </p>
+<button class="h-[48px] px-8 bg-primary-container text-on-primary rounded-[16px] font-body-reg hover:opacity-90 transition-opacity flex items-center gap-2">
+                Start exploring
+            </button>
+</section>
+<!-- Search Bar Mid-Page -->
+<section class="max-w-4xl mx-auto px-mobile-padding pb-section-lg">
+<div class="relative w-full">
+<span class="material-symbols-outlined absolute left-6 top-1/2 -translate-y-1/2 text-on-surface-variant text-2xl">search</span>
+<input class="w-full h-[64px] bg-white border border-outline-variant rounded-[20px] pl-16 pr-6 shadow-sm focus:ring-2 focus:ring-primary/10 font-body-lg text-lg outline-none" placeholder="What are you looking for today?" type="text"/>
+</div>
+</section>
+<!-- Trending Collections -->
+<section class="max-w-max-width mx-auto px-desktop-padding mb-section-lg">
+<div class="flex justify-between items-end mb-8">
+<h2 class="font-h1 text-h1 text-on-surface">Trending Collections</h2>
+<a class="font-body-sm text-primary hover:underline" href="#">View all</a>
+</div>
+<div class="flex gap-grid-gap overflow-x-auto pb-4 no-scrollbar">
+<!-- Category Chip 1 -->
+<div class="flex-shrink-0 group cursor-pointer">
+<div class="w-48 h-64 rounded-[16px] overflow-hidden mb-3 relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A serene minimalist living room featuring a sculptural beige sofa and a circular wooden coffee table. The space is bathed in soft afternoon sunlight filtering through linen curtains, creating a calm and airy atmosphere. The walls are finished in a smooth white plaster, embodying a high-end editorial interior design style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgCV8eo2ZLanZnIxVT_eLVHEZDxgqEektmhBAG4tJgSWXhWkeaCUkm-MfU49FNmKKETLWa8s-LWPKflDaWH-5me0YBJgT0y95x_9xrl94_eGCDx0k5sN5cejp7JVtRd7KqVtw13bk9haww-_VX4RRdYaipwecCpWDrt5dCxUhdgwblC84uOTMDlLITl1zyCDgEpthvrTfpJxgZKspm48s3Z08R0qi4_pPEgwZ8nNRqjTwXzajtBXlFwUaqdRMMPUsbeRDz_ePj4Ww"/>
+<div class="absolute inset-0 bg-black/10"></div>
+</div>
+<span class="font-body-reg text-on-surface">Minimalist Interiors</span>
+</div>
+<!-- Category Chip 2 -->
+<div class="flex-shrink-0 group cursor-pointer">
+<div class="w-48 h-64 rounded-[16px] overflow-hidden mb-3 relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Close up of futuristic tech hardware with glowing cyan and magenta LED strips against a dark brushed metal surface. The lighting is moody and cinematic, highlighting crisp metallic edges and complex circuit board patterns. The aesthetic is clean and sophisticated, reflecting a premium dark-mode technology interface style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBb7StP7CWW3SxCs2Q_XVXeOUPm6Kj_JM2EI55V-mZKG2VlLxWQVhEH-faZAfRRjbcwt-QRmQihppXMq71ROvjUJ5DZ5Gflw02be8T_Jx3J6KS067A4FwiUO1F3hwKGx7bijFcA0X_nOP3nzYJL1sOXa-1FHSVRGb1whGurGjhlE-mXyng67XgKmlB1yCIXabHBMVK4-WYb-7ytVPnhpADG2TcpqcEii7ikRO0MYQSpeKUvpYbzBj-gghPXC08mLoMxWEAH_wCNQqI"/>
+<div class="absolute inset-0 bg-black/10"></div>
+</div>
+<span class="font-body-reg text-on-surface">Future Tech</span>
+</div>
+<!-- Category Chip 3 -->
+<div class="flex-shrink-0 group cursor-pointer">
+<div class="w-48 h-64 rounded-[16px] overflow-hidden mb-3 relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Vibrant abstract digital art featuring flowing liquid gradients of deep red, burnt orange, and soft cream. The organic shapes overlap with a subtle grainy texture that gives it a tactile, paper-like quality. The composition is modern and balanced, perfectly aligning with a sophisticated contemporary gallery aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCiOHMGVMSG1PUzuOdWSEx164iMis-YQ-FXC5DQny1KW9hkOiulRGXCel9RMpCcIjAmorYoBpu0ZyBfLadNvKgYU03io3vHm1kGa79SFppNMRLpcz1LYd7Y-DYaRfOXoOzXq4m1bRSVGCyxNZr3o8q08JBptPKK8RJ0aBniBIjG2Li3mWnS1_s0TVvn5t1j41Lg6m8yuuihGUrmfdMat2_bcG9FZwm7THYH_XlOgf7cOqjV0gVaTJSJerDgxHXiuml59TjhDkT7hOQ"/>
+<div class="absolute inset-0 bg-black/10"></div>
+</div>
+<span class="font-body-reg text-on-surface">Abstract Forms</span>
+</div>
+<!-- Category Chip 4 -->
+<div class="flex-shrink-0 group cursor-pointer">
+<div class="w-48 h-64 rounded-[16px] overflow-hidden mb-3 relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A sophisticated industrial workspace with a sleek black desk and a designer mid-century modern chair. A single designer lamp casts a warm glow over an open sketchbook and a vintage camera. The room has high ceilings and large windows, captured in a clean and disciplined architectural photography style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWrCioU5Xtd5gziaA3VxQWnQWzXTwpLahHKuSa72qMNv4TnxTsrNSevwJL0j2HQHyzwzPwnqPgwWJH6c7ADFmddxf-IQVOf9zg1rX8mVg8pgFC3FGkQDBwifnYIAASDjzxhSGkd2ggXBtigDgWUxT878BAIvJlMHDLh2hd99ZBaC_4sG17KhXOWHyoiL0yG-LWFcE4hEVePpXPr52Iygn9zvar1uPs3-PRmmiUjGmywg7IJOPQ41d2ihlAHfLDs6VgqPCbvBMzIKI"/>
+<div class="absolute inset-0 bg-black/10"></div>
+</div>
+<span class="font-body-reg text-on-surface">Studio Vibes</span>
+</div>
+<!-- Category Chip 5 -->
+<div class="flex-shrink-0 group cursor-pointer">
+<div class="w-48 h-64 rounded-[16px] overflow-hidden mb-3 relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A collection of premium sustainable products including a white ceramic watch and a minimal glass bottle arranged on a light stone surface. The lighting is bright and high-key, emphasizing the clean lines and high-quality materials of the items. The overall mood is pure and sophisticated, typical of luxury lifestyle branding." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAa62zO8EWKTz9b2u9mqkBIbsgbaCrvUfmsw_zp53igW9qxcgf7Wsos5iw0Z4KqzxDtqDxBLsNd-C1Zxyvxa5-SN0qhwEuiMzn6bRxuspLpDaxP9lyiEuKTPNQNMfxNSNpx3EaG3UhKGga-EOx6RSR-BIp9vZTVXwmq9EDyA_E1G6lOOKPQCgbMWQ9HKhT9oTBxgyGUf8YiJrgJkKj8q8ZFpefhu_5IIUu6tMgQg7xwpX0pAF5jf23cZiUc3bMcQ0jEeVheApV62Ik"/>
+<div class="absolute inset-0 bg-black/10"></div>
+</div>
+<span class="font-body-reg text-on-surface">Product Design</span>
+</div>
+</div>
+</section>
+<!-- Main Discovery Grid -->
+<section class="max-w-max-width mx-auto px-desktop-padding pb-section-lg">
+<h2 class="font-h2 text-h2 text-on-surface mb-8">Exploration</h2>
+<div class="columns-2 md:columns-3 lg:columns-4 gap-grid-gap space-y-grid-gap">
+<!-- Card 1 -->
+<div class="masonry-item break-inside-avoid bg-white rounded-[16px] overflow-hidden custom-shadow border border-surface-container-highest group cursor-zoom-in">
+<img class="w-full h-auto object-cover" data-alt="A fashion-forward model wearing an oversized structured linen blazer in a soft off-white shade, standing against a Brutalist concrete wall. The harsh sunlight creates dramatic shadows that emphasize the sharp tailoring and texture of the fabric. The composition is editorial and high-contrast, reflecting a sophisticated urban aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCW9l2CvoRSF8VuoExUn_JstequkGKoB7fhFn-JvFdwzCQxzYTKTWg9RKM2Njz1tVTsFVLV0wYO6rszUZ0az1ttqXzXftGYjdvMDDfpNm6wYNqNxbB65tGdUdUFIr1W6hS7IOUKGRae9c22mgTrHS2nb9u2Jg0dYCZJ_d5-oU4CvDN4Eqjb1JvMcEQqkEWhu_4AtrK3N3hUP1UFEta2GS9vAe26VGAQ2uPEOo2y6h4FhLaaX6Zmppj-tJay_UtO72Z7JFYC6fvwcx0"/>
+<div class="p-4">
+<p class="font-body-reg text-on-surface">Tailored Narratives</p>
+<p class="font-body-sm text-on-surface-variant mt-1">Editorial • Fashion</p>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="masonry-item break-inside-avoid bg-white rounded-[16px] overflow-hidden custom-shadow border border-surface-container-highest group cursor-zoom-in">
+<img class="w-full h-auto object-cover" data-alt="A close-up shot of architectural details on a modern glass skyscraper reflecting a clear blue sky and wispy white clouds. The geometric patterns of the steel frame create a mesmerizing grid-like rhythm. The image is bright and crisp, showcasing a high-end architectural photography style with a focus on clean lines and precision." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTJuX0entS4beBS5jEjuj8Tvoi7qYuZhpNVIplGstlsL9EfjzhGmvrB_yraTOGxn0NPf6EquozZb6CWyiUwuXMQsTXxSp7jcUNgWAKcBwhbrC-QreaOOrna-Z3FclhuwOmcGw0A4irLMjY_NSD132KGupMP91c1T1z78Z0hg7zcIA43MebCvfMF67HtwxtTj8Zw3Sc1NAemhtQvI9WbMgfVBs6s-KspmpfSIHG9Cix77h6WecQvcqYHev7cY93wAt-x5Za2X0Knw4"/>
+<div class="p-4">
+<p class="font-body-reg text-on-surface">Geometric Glass</p>
+<p class="font-body-sm text-on-surface-variant mt-1">Architecture • Minimal</p>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="masonry-item break-inside-avoid bg-white rounded-[16px] overflow-hidden custom-shadow border border-surface-container-highest group cursor-zoom-in">
+<img class="w-full h-auto object-cover" data-alt="An expansive tropical beach at sunset with soft pink and lavender hues coloring the sky and reflecting on the calm turquoise water. The sand is pristine and white, with palm trees gently swaying in the background. The mood is serene and ethereal, captured in a high-fidelity travel photography style with a soft, dreamlike lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKzdLUQ4PhOCpuLq40YyNk-DF2mUS1amx8eIhQKD_AQ1kl4hnVK5P2TTC0B5P8Jdi01A-LCvxQd7tDjlcwjbDotenaUEpvBLW16LDMk2ZlsOQLGmJL7kRrHq7ST498qJ_uQnmu7OvaJVQNHDM66DcJy1KWrAOccX673NqjZSLesor89Rygc4TDY8daCh2wRHu9499D7rCFLrObbb9_51SgU3T-1E_87D7I7E2rUgHL93yOrFVzgekMc8yKGWUMbYcZ61oBQGeoemk"/>
+<div class="p-4">
+<p class="font-body-reg text-on-surface">Coastal Calm</p>
+<p class="font-body-sm text-on-surface-variant mt-1">Travel • Nature</p>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="masonry-item break-inside-avoid bg-white rounded-[16px] overflow-hidden custom-shadow border border-surface-container-highest group cursor-zoom-in">
+<img class="w-full h-auto object-cover" data-alt="A high-end kitchen interior featuring dark charcoal cabinetry, marble countertops with gray veining, and copper faucet accents. A bowl of fresh citrus sits on the island, adding a pop of color to the moody, sophisticated palette. The photography uses a shallow depth of field to highlight the exquisite textures and craftsmanship." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRBrG-fFFWPfykuXxjsLWDlcbUqHP34fEIB6c4rCPY4bdgMcfTS9zmedVHBXXBv9ccW-m0hp7WmoUMkTPj2_T7PQElXo8eqADwZ8ebi0wxeDIPzD8AoTnMhxZNbjocYZaPn0Fit2jS_RgRJr-CmzWEk-w8gRPAqUyT3mnnBybhgrdQ-GLQCWmjTXoO19p1udo2gzMylKTyAKtEqXQkUUf_FQFZSpgZfv7t7DrZBdArk9voUgxuWr0wAH8EZDsEBiX9jW8PVvPzrfI"/>
+<div class="p-4">
+<p class="font-body-reg text-on-surface">Modern Hearth</p>
+<p class="font-body-sm text-on-surface-variant mt-1">Interior • Kitchen</p>
+</div>
+</div>
+<!-- Card 5 -->
+<div class="masonry-item break-inside-avoid bg-white rounded-[16px] overflow-hidden custom-shadow border border-surface-container-highest group cursor-zoom-in">
+<img class="w-full h-auto object-cover" data-alt="A macro shot of a single monstera leaf with intricate natural perforations, set against a dark, moody background that makes the vibrant green pop. Water droplets are scattered across the waxy surface, reflecting the soft studio lighting. The aesthetic is clean and organic, celebrating the complex beauty of botanical forms." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCi-WfwFz_Aq7urZIiOHmQZSOJSZhPMqqYvVkX2at2Zq5CwsvD9VfOkRYixFwsPBmObRk1mhgpxEhwKYt759wuaOuioJrNBu6_JfzOqUlg_HFuHiYjK4jx1O_65Ylc2VUN0XAcKxFRki1c8BLIGKPNdzPFaLudiCW6ZJ44cyWiAcPD7kkr-DoawOQTwKXwFfxSNzFUIhdp7l7xXQSYPRPDyQu2BEphy07YIbau6GkoUDe2egKfg0hkZWM5lrcy90D_3p45fx8AVyn4"/>
+<div class="p-4">
+<p class="font-body-reg text-on-surface">Organic Complexity</p>
+<p class="font-body-sm text-on-surface-variant mt-1">Photography • Botany</p>
+</div>
+</div>
+<!-- Card 6 -->
+<div class="masonry-item break-inside-avoid bg-white rounded-[16px] overflow-hidden custom-shadow border border-surface-container-highest group cursor-zoom-in">
+<img class="w-full h-auto object-cover" data-alt="A sleek digital user interface displayed on a high-resolution tablet, showcasing clean typography, ample whitespace, and smooth purple to pink gradients. The design is minimalist and user-centric, with refined iconography and a clear visual hierarchy. The scene is shot in a bright, modern studio environment with soft ambient lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfb9EtFKZxH4LMI4BDa4qfoSow7hn1ziYMnOLEY8_vQ6mCrzNaWgow85bHP7SEUJZD9wHYSTsWnQ9dUvLlbHx-kEsdsSMdh3q8HuEA6u1kSgS7V3HqQkFcsP0Gqx6onJTj9WD1Fu-siCsnetwlJGHEm9gN8X5QCql5cMwCP5LgEGKCVLbR3ky9w-KV4-ADi6Y0rc78JYjL2iOD-awkY_PnaQKf3XBAYAh8hygIcJ0QIkrFbXkJr66KZJ7gHt2RIstL8ewljb27U4o"/>
+<div class="p-4">
+<p class="font-body-reg text-on-surface">System Design</p>
+<p class="font-body-sm text-on-surface-variant mt-1">UI/UX • Interface</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-section-xs bg-surface-container-low dark:bg-surface-container-lowest border-t border-surface-container-highest dark:border-outline-variant">
+<div class="flex flex-col md:flex-row justify-between items-center px-desktop-padding max-w-max-width mx-auto gap-4">
+<div class="flex items-center gap-6">
+<span class="font-h2 text-h2 text-secondary">Curate.</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">© 2024 Curate Inc. All rights reserved.</p>
+</div>
+<nav class="flex gap-6">
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary hover:underline decoration-primary underline-offset-4 transition-all duration-300 ease-in-out" href="#">About</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary hover:underline decoration-primary underline-offset-4 transition-all duration-300 ease-in-out" href="#">Privacy</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary hover:underline decoration-primary underline-offset-4 transition-all duration-300 ease-in-out" href="#">Terms</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary hover:underline decoration-primary underline-offset-4 transition-all duration-300 ease-in-out" href="#">Careers</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary hover:underline decoration-primary underline-offset-4 transition-all duration-300 ease-in-out" href="#">Help</a>
+</nav>
+<div class="flex gap-4">
+<button class="p-2 hover:bg-surface-container-highest rounded-full transition-all">
+<span class="material-symbols-outlined text-secondary text-lg" data-icon="language">language</span>
+</button>
+<button class="p-2 hover:bg-surface-container-highest rounded-full transition-all">
+<span class="material-symbols-outlined text-secondary text-lg" data-icon="share">share</span>
+</button>
+</div>
+</div>
+</footer>
+</body></html>
